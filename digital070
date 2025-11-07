@@ -1,0 +1,46 @@
+import React from 'react';
+
+export default function LandingPage() {
+  return (
+    <div style={{fontFamily: "Inter, Poppins, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial", background: 'linear-gradient(180deg,#f0f4ff,#ffffff,#dbeafe)', color: '#0f172a', minHeight: '100vh', padding: 36}}>
+      <div style={{maxWidth: 1100, margin: '0 auto', textAlign: 'center'}}>
+        <header style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18}}>
+          <img src="https://cdn-icons-png.flaticon.com/512/1042/1042339.png" alt="Logo Crece 360 Digital" style={{width:96,height:96,borderRadius:12,objectFit:'cover',boxShadow:'0 6px 18px rgba(15,23,42,0.08)'}}/>
+          <h1 style={{fontSize: '2rem', margin: '14px 0', color: '#2563eb'}}>Crece 360 Digital</h1>
+          <p style={{maxWidth:820, margin: '0 auto 20px', fontSize: '1.05rem', color: '#0b1220'}}>
+            Nos especializamos en la venta de productos digitales. Regístrate y recibe <strong>gratis</strong> nuestro <em>Curso de Bajo Eléctrico para Principiantes</em> — clases prácticas, ejercicios diarios y seguimiento por WhatsApp.
+          </p>
+        </header>
+
+        <section aria-label="Servicios y productos" style={{display:'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap:18, margin:'30px 0'}}>
+          <div style={{background:'#fff', borderRadius:12, padding:20, boxShadow:'0 6px 18px rgba(15,23,42,0.06)', textAlign:'left'}}>
+            <h3 style={{margin:'0 0 8px', color:'#2563eb'}}>Cursos Online</h3>
+            <p>Lecciones paso a paso diseñadas para que avances rápidamente y toques tus primeras canciones.</p>
+          </div>
+          <div style={{background:'#fff', borderRadius:12, padding:20, boxShadow:'0 6px 18px rgba(15,23,42,0.06)', textAlign:'left'}}>
+            <h3 style={{margin:'0 0 8px', color:'#2563eb'}}>Plantillas y Recursos</h3>
+            <p>Plantillas listas para usar: guiones, hojas de práctica y materiales descargables.</p>
+          </div>
+          <div style={{background:'#fff', borderRadius:12, padding:20, boxShadow:'0 6px 18px rgba(15,23,42,0.06)', textAlign:'left'}}>
+            <h3 style={{margin:'0 0 8px', color:'#2563eb'}}>Guías y Ebooks</h3>
+            <p>Manuales que te acompañan en temas de música, productividad y monetización digital.</p>
+          </div>
+        </section>
+
+        <section aria-label="Promoción principal" style={{background:'#2563eb', color:'#fff', borderRadius:12, padding:28, margin:'28px 0', display:'flex', flexDirection:'column', alignItems:'center', gap:14}}>
+          <h2 style={{margin:0, fontSize:'1.4rem'}}>🎸 Curso Gratis: Bajo Eléctrico para Principiantes</h2>
+          <p style={{maxWidth:720, margin:'0 auto'}}>Recibe acceso inmediato al curso gratuito mediante WhatsApp. El bot te enviará el material y luego te ofrecerá opciones de cursos avanzados si te interesa continuar.</p>
+          <div style={{display:'flex', gap:12, flexWrap:'wrap', justifyContent:'center'}}>
+            <a href="https://wa.me/50233303953?text=Hola%20quiero%20mi%20curso%20gratis%20de%20bajo%20eléctrico%20para%20principiantes" target="_blank" rel="noopener noreferrer" style={{display:'inline-block', padding:'12px 20px', borderRadius:999, textDecoration:'none', fontWeight:600, background:'#25d366', color:'#fff'}}>📩 Enviarme el curso por WhatsApp</a>
+            <a href="https://www.facebook.com/crece360digital" target="_blank" rel="noopener noreferrer" style={{display:'inline-block', padding:'12px 20px', borderRadius:999, textDecoration:'none', fontWeight:600, background:'#1877f2', color:'#fff'}}>🔗 Visitar Facebook</a>
+          </div>
+        </section>
+
+        <footer style={{marginTop:30, padding:'18px 0', fontSize:'0.95rem', color:'#334155', textAlign:'center'}}>
+          <p>© 2025 Crece 360 Digital — Productos digitales y cursos. URL de prueba: <strong>https://crece360digital.vercel.app</strong></p>
+        </footer>
+      </div>
+    </div>
+
+
+
